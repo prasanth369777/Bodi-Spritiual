@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>Bodhi Spiritual Path | Vinodhan - Teachings & Awakening</title>
+    
+    <meta
+      name="description"
+      content="Authentic Karma Kagyu teachings compiled by Shamar Rinpoche. Join Vinodhan on the Bodhi Spiritual Path for structured meditation, mind training, and true awakening."
+    />
+    <meta 
+      name="keywords" 
+      content="Bodhi Spiritual Path, Vinodhan, Karma Kagyu, Shamar Rinpoche, Mind Training, Lojong, Shamatha, Vipashyana, Meditation, Awakening, Spiritual Path" 
+    />
+    <meta name="author" content="Vinodhan" />
+    
+    <meta name="theme-color" content="#1C1917" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vinodhan.com/" />
+    <meta property="og:title" content="Bodhi Spiritual Path | Vinodhan - Teachings & Awakening" />
+    <meta
+      property="og:description"
+      content="Authentic Karma Kagyu teachings for contemporary life. Step-by-step spiritual curriculum by Vinodhan."
+    />
+    <meta property="og:image" content="%PUBLIC_URL%/bodhi-preview.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bodhi Spiritual Path | Vinodhan" />
+    <meta
+      name="twitter:description"
+      content="Authentic Karma Kagyu teachings and structured meditation curriculum for modern life."
+    />
+    <meta name="twitter:image" content="%PUBLIC_URL%/bodhi-preview.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="canonical" href="https://vinodhan.com/" />
+
+    <meta name="robots" content="index, follow" />
+
+    <style>
+      /* 1. Sets background to Dark Stone color immediately to prevent flash */
+      body {
+        background-color: #1C1917; 
+        color: #E7E5E4; /* Light Stone Text */
+        margin: 0;
+        font-family: 'Poppins', 'Inter', sans-serif;
+      }
+
+      /* 2. Prevents Horizontal Scrollbar caused by decorative elements */
+      html, body {
+        overflow-x: hidden;
+        width: 100%;
+        -webkit-font-smoothing: antialiased;
+        scroll-behavior: smooth;
+      }
+
+      /* 3. Simple loading state */
+      #root:empty::before {
+        content: "Awakening...";
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: #D97706;
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-style: italic;
+        font-size: 1.2rem;
+        letter-spacing: 0.1em;
+      }
+
+      /* 4. Font utility classes */
+      .font-poppins {
+        font-family: 'Poppins', 'Inter', sans-serif;
+      }
+
+      .font-inter {
+        font-family: 'Inter', 'Poppins', sans-serif;
+      }
+
+      /* 5. Heading styles */
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      /* 6. Body text */
+      p, li, span, a, button, input, textarea {
+        font-family: 'Poppins', 'Inter', sans-serif;
+      }
+
+      .heading-display {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+      }
+
+      .body-text {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 400;
+        line-height: 1.7;
+      }
+
+      .body-text-light {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 300;
+        line-height: 1.7;
+      }
+
+      .body-text-medium {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 500;
+        line-height: 1.6;
+      }
+
+      .btn {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+      }
+
+      .nav-link {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 500;
+      }
+
+      .testimonial-text {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 300;
+        font-style: italic;
+        line-height: 1.8;
+      }
+
+      .testimonial-author {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 600;
+      }
+
+      .price-display {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .caption-text {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 400;
+        font-size: 0.875rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .hero-title {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+      }
+
+      .hero-subtitle {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 300;
+        line-height: 1.6;
+      }
+
+      .section-title {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .section-subtitle {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 300;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .form-label {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 500;
+      }
+
+      .form-input {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 400;
+      }
+
+      .footer-text {
+        font-family: 'Poppins', 'Inter', sans-serif;
+        font-weight: 300;
+      }
+
+      .footer-heading {
+        font-family: 'Inter', 'Poppins', sans-serif;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to view this experience.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
